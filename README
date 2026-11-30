@@ -1,3 +1,12 @@
+wignix-slstatus
+===============
+The status bar text of WigNix i586 (ThinkPad 770). slstatus with a tracked
+config.h: the Los Angeles date and time, refreshed once a minute; no
+battery field, the ThinkPad has its own indicator. Packaged as `slstatus`
+in wignix-packages.
+
+The upstream README follows.
+
 slstatus - suckless status
 ==========================
 slstatus is a suckless status monitor for window managers that use WM_NAME
